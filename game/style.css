@@ -1,0 +1,13 @@
+html, body {
+  margin: 0; padding: 0; height: 100%; overflow: hidden;
+  background: #16241c; font-family: Georgia, 'Times New Roman', serif;
+}
+#game {
+  display: block; margin: 0 auto; width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16)); background: #79a85b; cursor: crosshair;
+}
+#hint {
+  position: fixed; left: 0; right: 0; bottom: 6px; text-align: center;
+  color: #d8e6c8; font-size: 13px; letter-spacing: .04em; pointer-events: none;
+  text-shadow: 0 1px 3px rgba(0,0,0,.8);
+}
